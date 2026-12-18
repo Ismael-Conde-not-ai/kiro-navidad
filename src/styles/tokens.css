@@ -1,0 +1,31 @@
+:root {
+  color-scheme: light;
+
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  --font-rounded:
+    ui-rounded, 'SF Pro Rounded', 'Arial Rounded MT Bold', 'Segoe UI', system-ui, sans-serif;
+
+  /* Interface colours. Contrast ratios are measured against white. */
+  --ink: #1e1b4b; /* 16.0:1 */
+  --ink-muted: #4a4766; /* 8.8:1 */
+  --accent: #be185d; /* 6.0:1 */
+  --accent-strong: #9d174d; /* 7.9:1, used on the tinted page background */
+  --control-border: #6e6a8a; /* 5.1:1, above the 3:1 needed for component boundaries */
+  --placeholder: #6b6785; /* 5.4:1 */
+  --focus-ring: #5b21b6; /* 9.0:1 */
+
+  --surface: rgb(255 255 255 / 0.88);
+  --surface-border: rgb(30 27 75 / 0.08);
+  --option-border: #e2dff0;
+  --option-selected-bg: #fff5fa;
+
+  --radius-lg: 1.5rem;
+  --radius-md: 1rem;
+  --radius-sm: 0.75rem;
+
+  --shadow-soft: 0 1px 2px rgb(30 27 75 / 0.06), 0 18px 40px -18px rgb(30 27 75 / 0.28);
+
+  --tap-size: 2.75rem; /* 44 px */
+  --focus-width: 3px;
+}

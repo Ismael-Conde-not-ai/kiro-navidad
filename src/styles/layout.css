@@ -1,0 +1,96 @@
+body {
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  color: var(--ink);
+  background: #fbf9ff;
+}
+
+/* Mobile first: one column. Theme stylesheets tint the ambient background. */
+.app-shell {
+  min-block-size: 100dvh;
+  padding-block: clamp(1.25rem, 4vw, 3rem);
+  padding-inline: clamp(0.875rem, 4vw, 3rem);
+  background:
+    radial-gradient(60rem 36rem at 0% 0%, var(--ambient-a, #f5e1ff) 0%, transparent 65%),
+    radial-gradient(48rem 36rem at 100% 0%, var(--ambient-b, #dde6ff) 0%, transparent 60%),
+    linear-gradient(180deg, #fdfbff 0%, #f6f3ff 100%);
+}
+
+.app-header {
+  max-inline-size: 72rem;
+  margin-inline: auto;
+  margin-block-end: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.app-header__eyebrow {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-strong);
+}
+
+.app-header__title {
+  margin-block: 0.25rem 0.5rem;
+  font-size: clamp(1.875rem, 1.1rem + 4vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .app-header__title {
+    /* Every gradient stop keeps at least 6:1 contrast against the light background. */
+    background: linear-gradient(90deg, #5b21b6 0%, #be185d 55%, #1d4ed8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+.app-header__lead {
+  max-inline-size: 60ch;
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.125rem);
+  color: var(--ink-muted);
+}
+
+.layout {
+  display: grid;
+  gap: clamp(1rem, 3vw, 2rem);
+  max-inline-size: 72rem;
+  margin-inline: auto;
+}
+
+@media (min-width: 768px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    align-items: start;
+  }
+}
+
+/* Keep the card in view while editing when there is enough height for it. */
+@media (min-width: 768px) and (min-height: 760px) {
+  .preview {
+    position: sticky;
+    inset-block-start: 1.5rem;
+  }
+}
+
+.panel {
+  padding: clamp(1rem, 3.5vw, 2rem);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+.panel__title {
+  margin-block-end: 1rem;
+  font-size: clamp(1.125rem, 1rem + 0.6vw, 1.375rem);
+  font-weight: 700;
+  line-height: 1.2;
+}

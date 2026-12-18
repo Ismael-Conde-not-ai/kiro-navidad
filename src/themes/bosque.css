@@ -1,0 +1,41 @@
+/* Bosque: deep greens, gold details and a classic tree with string lights. */
+[data-theme='bosque'] {
+  --ambient-a: #dcfce7;
+  --ambient-b: #fef3c7;
+
+  --card-bg:
+    radial-gradient(90% 60% at 50% 0%, #1f6f4a 0%, transparent 70%),
+    linear-gradient(170deg, #0f3d2e 0%, #0b2e22 55%, #071f17 100%);
+  --card-shadow: 0 30px 60px -24px rgb(6 78 59 / 0.65), inset 0 0 0 2px rgb(252 211 77 / 0.35);
+
+  --card-ink: #fef3c7;
+  --card-heading: #fcd34d;
+  --card-accent-ink: #fde68a;
+  --card-accent: #ef4444;
+  --card-accent-2: #fbbf24;
+  --card-accent-3: #fde68a;
+
+  --card-surface: rgb(4 28 19 / 0.6);
+  --card-surface-border: rgb(252 211 77 / 0.4);
+
+  --card-font-display: var(--font-serif);
+  --card-display-weight: 700;
+
+  --card-glow-a: #fbbf24;
+  --card-glow-b: #22c55e;
+  --card-star: #fde68a;
+  --card-wire: #a16207;
+  --card-tree: #2f855a;
+  --card-trunk: #78350f;
+  --card-snow: #ecfdf5;
+
+  --decor-glow-opacity: 0.25;
+  --decor-stars-opacity: 0.6;
+  --decor-snow-opacity: 0.55;
+  --decor-lights-opacity: 1;
+  --decor-tree-opacity: 1;
+}
+
+[data-theme='bosque'] .card__recipient {
+  font-style: italic;
+}

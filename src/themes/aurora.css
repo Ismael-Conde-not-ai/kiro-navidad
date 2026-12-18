@@ -1,0 +1,38 @@
+/* Aurora: violet, pink and blue gradients with soft lights and snow. */
+[data-theme='aurora'] {
+  --ambient-a: #f5e1ff;
+  --ambient-b: #dde6ff;
+
+  --card-bg:
+    radial-gradient(120% 80% at 10% 0%, #7c3aed 0%, transparent 60%),
+    radial-gradient(100% 70% at 100% 100%, #db2777 0%, transparent 60%),
+    linear-gradient(160deg, #3b0764 0%, #581c87 45%, #1e3a8a 100%);
+  --card-shadow: 0 30px 60px -24px rgb(88 28 135 / 0.6), inset 0 0 0 1px rgb(255 255 255 / 0.1);
+
+  --card-ink: #fff;
+  --card-heading: #fff;
+  --card-accent-ink: #fbcfe8;
+  --card-accent: #f472b6;
+  --card-accent-2: #a5b4fc;
+  --card-accent-3: #fde68a;
+
+  --card-surface: rgb(30 10 60 / 0.45);
+  --card-surface-border: rgb(255 255 255 / 0.22);
+
+  --card-font-display: var(--font-rounded);
+  --card-display-weight: 800;
+
+  --card-glow-a: #f0abfc;
+  --card-glow-b: #67e8f9;
+  --card-star: #fdf4ff;
+  --card-wire: #e9d5ff;
+  --card-tree: #c4b5fd;
+  --card-trunk: #a78bfa;
+  --card-snow: #fff;
+
+  --decor-glow-opacity: 0.55;
+  --decor-stars-opacity: 0.9;
+  --decor-snow-opacity: 0.9;
+  --decor-lights-opacity: 0;
+  --decor-tree-opacity: 0.18;
+}

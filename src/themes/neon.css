@@ -1,0 +1,50 @@
+/* Neón: dark night with cyan, magenta and yellow glows. */
+[data-theme='neon'] {
+  --ambient-a: #cffafe;
+  --ambient-b: #fae8ff;
+
+  --card-bg:
+    radial-gradient(80% 60% at 0% 100%, rgb(217 70 239 / 0.45) 0%, transparent 60%),
+    radial-gradient(70% 50% at 100% 0%, rgb(34 211 238 / 0.35) 0%, transparent 60%),
+    linear-gradient(180deg, #0b0720 0%, #120a2e 100%);
+  --card-shadow: 0 0 0 1px rgb(34 211 238 / 0.3), 0 30px 70px -24px rgb(217 70 239 / 0.6);
+
+  --card-ink: #f8fafc;
+  --card-heading: #67e8f9;
+  --card-accent-ink: #fde047;
+  --card-accent: #22d3ee;
+  --card-accent-2: #f0abfc;
+  --card-accent-3: #fde047;
+
+  --card-surface: rgb(11 7 32 / 0.6);
+  --card-surface-border: rgb(34 211 238 / 0.45);
+
+  --card-font-display: var(--font-sans);
+  --card-display-weight: 900;
+
+  --card-glow-a: #d946ef;
+  --card-glow-b: #22d3ee;
+  --card-star: #fde047;
+  --card-wire: #818cf8;
+  --card-tree: transparent;
+  --card-trunk: transparent;
+  --card-snow: #fff;
+
+  --decor-glow-opacity: 0.5;
+  --decor-stars-opacity: 1;
+  --decor-snow-opacity: 0;
+  --decor-lights-opacity: 1;
+  --decor-tree-opacity: 0.55;
+}
+
+[data-theme='neon'] .card__recipient {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-shadow: 0 0 18px rgb(34 211 238 / 0.6);
+}
+
+[data-theme='neon'] .decor-tree__layer {
+  stroke: #f0abfc;
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
